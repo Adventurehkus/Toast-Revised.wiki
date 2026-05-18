@@ -1,6 +1,3 @@
-
-# 🚀 Wiki Page 2: `Performance-&-JVM.md`
-
 # ⚡ Performance Calibration & JVM Engine
 
 To unlock the maximum framerate potential of Toast Revised, the runtime environment requires precise garbage collection handling and optimized memory allocation. Below is the official runtime engine profile recommended for launching this pack.
