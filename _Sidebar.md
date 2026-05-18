@@ -7,5 +7,5 @@
 
 ### 🚀 Distribution Channels
 
-* [[Modrinth Project Page](https://modrinth.com/)](https://modrinth.com)
-* [[CurseForge Project Page](https://curseforge.com/)](https://curseforge.com)
+* [[CurseForge Project Page](https://curseforge.com/minecraft/modpacks/toast-revised)]
+* [[Modrinth Project Page](https://modrinth.com/modpack/toast-revised)]
