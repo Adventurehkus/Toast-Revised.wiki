@@ -1,10 +1,10 @@
 ### 🍞 Toast Revised Documentation
 
 * [[Home]]
-* [[Performance & JVM Engine|Performance-&-JVM]]
-* [[Development Roadmap|Development-Roadmap]]
-* [[Multiplayer & Socials|Multiplayer-&-Social]]
 * [[Installation Guide|Installation-Guide]]
+* [[Performance & JVM Engine|Performance-&-JVM]]
+* [[Multiplayer & Socials|Multiplayer-&-Social]]
+* [[Development Roadmap|Development-Roadmap]]
 
 ### 🚀 Distribution Channels
 
