@@ -19,7 +19,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ## 🟠 Method 2: CurseForge App (`.zip`)
 *Exclusive to CurseForge. Recommended if you prefer using the standard CurseForge ecosystem.*
 
-1. **Download the File:** Grab the official distribution zip exclusively from our CurseForge project profile. *(Note: This file contains only a manifest index, not the raw mod files).*
+1. **Download the File:** Grab the official distribution zip exclusively from our [Curseforge Version Page](https://curseforge.com/minecraft/modpacks/toast-revised/files/8116126). *(Note: This file contains only a manifest index, not the raw mod files).*
 2. **Open CurseForge:** Launch the **CurseForge App** on your PC.
 3. **Import the Profile:**
    * Look at the top navigation bar and select **Create Custom Profile**.
