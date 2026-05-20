@@ -7,7 +7,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ## 🟢 Method 1: Modrinth Launcher (`.mrpack`)
 *Exclusive to Modrinth. Recommended for the fastest automated setup and native launch scaling.*
 
-1. **Download the File:** Grab the official `Toast-Revised-v21.11.mrpack` exclusively from our [Modrinth Version Page](https://modrinth.com/modpack/toast-revised/version/v21.11).
+1. **Download the File:** Grab the official `Toast-Revised-[Version].mrpack` exclusively from our [Modrinth Versions Page](https://modrinth.com/modpack/toast-revised/versions).
 2. **Open Your Launcher:** Launch the **Modrinth App**, **Prism Launcher**, or **ATLauncher**.
 3. **Import the Pack:**
    * *Modrinth App:* Click **Create Instance** > **From File** and select the downloaded `.mrpack`.
@@ -19,21 +19,21 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ## 🟠 Method 2: CurseForge App (`.zip`)
 *Exclusive to CurseForge. Recommended if you prefer using the standard CurseForge ecosystem.*
 
-1. **Download the File:** Grab the official distribution zip exclusively from our [Curseforge Version Page](https://curseforge.com/minecraft/modpacks/toast-revised/files/8116126). *(Note: This file contains only a manifest index, not the raw mod files).*
+1. **Download the File:** Grab the latest official distribution zip exclusively from our [Curseforge Version Page](https://curseforge.com/minecraft/modpacks/toast-revised/files). *(Note: This file contains only a manifest index, not the raw mod files).*
 2. **Open CurseForge:** Launch the **CurseForge App** on your PC.
 3. **Import the Profile:**
    * Look at the top navigation bar and select **Create Custom Profile**.
    * Instead of typing a name, click the **Import** hyperlink text at the top of the pop-up window.
    * Direct the file explorer to your downloaded CurseForge `.zip` profile.
-4. **Automatic Compilation:** CurseForge will read our project index tracker, automatically install **Fabric 1.21.11**, pull all correct mod versions from their CDN, and construct your instance.
+4. **Automatic Compilation:** CurseForge will read our project index tracker, automatically install the correct version of **Fabric**, pull all correct mod versions from their CDN, and construct your instance.
 
 ---
 
 ## 🔵 Method 3: GitHub Manual Source Archive (`.zip`)
-*Exclusive to GitHub Releases. Recommended for vanilla launcher users, MultiMC, or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
+*Exclusive to [Github Release Page](https://github.com/Adventurehkus/Toast-Revised/releases). Recommended for vanilla launcher users, MultiMC, or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
 
 ### 🛠️ Prerequisites
-Before extracting the files, ensure you have created a clean, standalone **Fabric 1.21.11** profile using your choice of launcher.
+Before extracting the files, ensure you have created a clean, standalone **Fabric** profile matching the Minecraft version of the release you downloaded.
 
 ### 📂 Archive Contents Overview
 Inside this GitHub-exclusive archive, you will find the following core directories and structures:
@@ -50,7 +50,7 @@ Inside this GitHub-exclusive archive, you will find the following core directori
 2. **Backup Existing Data:** If you are overwriting an existing active profile, make a backup copy of your personal `saves/` or `options.txt` files first.
 3. **Extract & Merge:** Extract the contents of the GitHub source `.zip` directly into your target game or instance folder. 
    * Allow your operating system to safely merge directories and **overwrite** files if prompted (this ensures our custom configuration profiles, `servers.dat`, and optimized `options.txt` map correctly).
-4. **Boot Up:** Start your launcher, verify your profile is set to launch **Fabric 1.21.11**, and hit Play!
+4. **Boot Up:** Start your launcher, verify your profile is set to boot the correct version of **Fabric**, and hit Play!
 
 ---
 
