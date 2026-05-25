@@ -2,10 +2,11 @@
 
 Playing with friends shouldn't require paying for third-party hosting, managing complex server files, or setting up tricky network port forwarding.
 
-## 🌐 Seamless Hosting via Essential
+## 🌐 Seamless Hosting via e4mc
 
-Toast Revised integrates the **Essential** mod directly into its client architecture to make social gaming completely friction-free.
+Toast Revised integrates the lightweight, open-source **e4mc** mod directly into its client architecture to make social gaming completely friction-free without sacrificing performance.
 
-* **Direct Host-and-Play:** You can invite players straight into your single-player worlds instantly. As long as your friends are on your Essential contacts list, they can jump right into your active game session.
-* **Zero Performance Tax:** Because the connection uses a highly secure, direct peer-to-peer relay, your local client doesn't suffer the massive performance drag typical of traditional heavy local server hosting setups.
-* **In-Game Cosmetics & Customization:** Express yourself seamlessly across multiplayer instances with built-in wardrobe systems and customized player expressions that render flawlessly inside the Vanilla+ ecosystem.
+* **Frictionless Vanilla Connections:** You can invite players straight into your single-player worlds instantly. Only the host needs the mod installed—your friends can join your world using a completely unmodded vanilla Minecraft client.
+* **Zero UI Overhaul or Bloat:** Unlike heavy multiplayer alternatives that clutter your title screen with microtransactions, custom menus, and accounts, e4mc runs silently in the background and respects Toast's custom minimalist menus.
+* **Instant Reverse-Tunneling:** Simply load into your single-player world, hit Escape, and click the standard vanilla **"Open to LAN"** button. The mod instantly generates a secure, private public link (e.g., `xxxx.e4mc.link`) in your chat box to share with your friends.
+* **Pure Performance Focus:** Because e4mc relies on public, lightweight proxy tunnels instead of running a heavy local server engine or background telemetry trackers, your local client preserves maximum frame rates and memory headroom.
