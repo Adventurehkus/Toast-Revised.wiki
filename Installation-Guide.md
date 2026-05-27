@@ -7,11 +7,9 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ## 🟢 Method 1: Modrinth Launcher (`.mrpack`)
 *Exclusive to Modrinth. Recommended for the fastest automated setup and native launch scaling.*
 
-1. **Download the File:** Grab the official `Toast-Revised-[Version].mrpack` exclusively from our [Modrinth Versions Page](https://modrinth.com/modpack/toast-revised/versions).
-2. **Open Your Launcher:** Launch the **Modrinth App**, **Prism Launcher**, or **ATLauncher**.
-3. **Import the Pack:**
-   * *Modrinth App:* Click **Create Instance** > **From File** and select the downloaded `.mrpack`.
-   * *Prism Launcher:* Click **Add Instance** > **Import** > **Browse** and select the `.mrpack`.
+1. **Download the File:** Grab the official `Toast Revised: [Version].mrpack` exclusively from our [Modrinth Versions Page](https://modrinth.com/modpack/toast-revised/versions).
+2. **Open Your Launcher:** Open your preferred Minecraft launcher that supports the modern `.mrpack` format (such as Modrinth App, Prism Launcher, ATLauncher, etc.).
+3. **Import the Pack:** Select your launcher's option to create a new instance by importing a file, and choose the downloaded `.mrpack`.
 4. **Launch & Play:** The launcher will automatically read the index manifest, download all approved utility mods, inject the custom `YOSBR` asset profiles, and set up your game instantly.
 
 ---
@@ -30,7 +28,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ---
 
 ## 🔵 Method 3: GitHub Manual Source Archive (`.zip`)
-*Exclusive to [Github Release Page](https://github.com/Adventurehkus/Toast-Revised/releases). Recommended for vanilla launcher users, MultiMC, or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
+*Exclusive to [Github Release Page](https://github.com/Adventurehkus/Toast-Revised/releases). Recommended for vanilla launcher users or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
 
 ### 🛠️ Prerequisites
 Before extracting the files, ensure you have created a clean, standalone **Fabric** profile matching the Minecraft version of the release you downloaded.
