@@ -28,7 +28,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ---
 
 ## 🔵 Method 3: GitHub Manual Source Archive (`.zip`)
-*Exclusive* to our GitHub releases page: https://github.com/Adventurehkus/Toast-Revised/releases. Recommended for vanilla launcher users or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.
+Exclusive to our GitHub releases page: https://github.com/Adventurehkus/Toast-Revised/releases. Recommended for vanilla launcher users or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.
 
 ### 🛠️ Prerequisites
 Before extracting the files, ensure you have created a clean, standalone **Fabric** profile matching the Minecraft version of the release you downloaded.
