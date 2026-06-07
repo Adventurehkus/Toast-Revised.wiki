@@ -7,7 +7,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ## 🟢 Method 1: Modrinth Launcher (`.mrpack`)
 *Exclusive to Modrinth. Recommended for the fastest automated setup and native launch scaling.*
 
-1. **Download the File:** Grab the official `Toast Revised: [Version].mrpack` exclusively from our [Modrinth Versions Page](https://modrinth.com/modpack/toast-revised/versions).
+1. **Download the File:** Grab the official `Toast Revised: [Version].mrpack` exclusively from our Modrinth versions page: https://modrinth.com/modpack/toast-revised/versions.
 2. **Open Your Launcher:** Open your preferred Minecraft launcher that supports the modern `.mrpack` format (such as Modrinth App, Prism Launcher, ATLauncher, etc.).
 3. **Import the Pack:** Select your launcher's option to create a new instance by importing a file, and choose the downloaded `.mrpack`.
 4. **Launch & Play:** The launcher will automatically read the index manifest, download all approved utility mods, inject the custom `YOSBR` asset profiles, and set up your game instantly.
@@ -17,7 +17,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ## 🟠 Method 2: CurseForge App (`.zip`)
 *Exclusive to CurseForge. Recommended if you prefer using the standard CurseForge ecosystem.*
 
-1. **Download the File:** Grab the latest official distribution zip exclusively from our [Curseforge Version Page](https://curseforge.com/minecraft/modpacks/toast-revised/files). *(Note: This file contains only a manifest index, not the raw mod files).*
+1. **Download the File:** Grab the latest official distribution zip exclusively from our Curseforge version page: https://curseforge.com/minecraft/modpacks/toast-revised/files. *(Note: This file contains only a manifest index, not the raw mod files).*
 2. **Open CurseForge:** Launch the **CurseForge App** on your PC.
 3. **Import the Profile:**
    * Look at the top navigation bar and select **Create Custom Profile**.
@@ -28,7 +28,7 @@ Welcome to the official setup guide for Toast Revised. Depending on how you want
 ---
 
 ## 🔵 Method 3: GitHub Manual Source Archive (`.zip`)
-*Exclusive to [Github Release Page](https://github.com/Adventurehkus/Toast-Revised/releases). Recommended for vanilla launcher users or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
+*Exclusive to our GitHub releases page: https://github.com/Adventurehkus/Toast-Revised/releases. Recommended for vanilla launcher users or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
 
 ### 🛠️ Prerequisites
 Before extracting the files, ensure you have created a clean, standalone **Fabric** profile matching the Minecraft version of the release you downloaded.
