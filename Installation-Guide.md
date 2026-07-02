@@ -1,58 +1,99 @@
 # 💾 Installation Guide
 
-Welcome to the official setup guide for Toast Revised. Depending on how you want to manage your game instance, choose one of the three exclusive deployment methods below.
+Welcome to the installation guide for **Toast Revised**. Choose the installation method that best fits the launcher you use.
 
 ---
 
-## 🟢 Method 1: Modrinth Launcher (`.mrpack`)
-*Exclusive to Modrinth. Recommended for the fastest automated setup and native launch scaling.*
+## Method 1: Modrinth App (.mrpack)
 
-1. **Download the File:** Grab the official `Toast Revised: [Version].mrpack` exclusively from our Modrinth versions page: https://modrinth.com/modpack/toast-revised/versions.
-2. **Open Your Launcher:** Open your preferred Minecraft launcher that supports the modern `.mrpack` format (such as Modrinth App, Prism Launcher, ATLauncher, etc.).
-3. **Import the Pack:** Select your launcher's option to create a new instance by importing a file, and choose the downloaded `.mrpack`.
-4. **Launch & Play:** The launcher will automatically read the index manifest, download all approved utility mods, inject the custom `YOSBR` asset profiles, and set up your game instantly.
+Installing through the Modrinth App is the easiest way to get started.
 
----
+1. Download the latest version of Toast Revised from Modrinth:
+   https://modrinth.com/modpack/toast-revised/versions
 
-## 🟠 Method 2: CurseForge App (`.zip`)
-*Exclusive to CurseForge. Recommended if you prefer using the standard CurseForge ecosystem.*
+2. Open the **Modrinth App**.
 
-1. **Download the File:** Grab the latest official distribution zip exclusively from our Curseforge version page: https://curseforge.com/minecraft/modpacks/toast-revised/files. *(Note: This file contains only a manifest index, not the raw mod files).*
-2. **Open CurseForge:** Launch the **CurseForge App** on your PC.
-3. **Import the Profile:**
-   * Look at the top navigation bar and select **Create Custom Profile**.
-   * Instead of typing a name, click the **Import** hyperlink text at the top of the pop-up window.
-   * Direct the file explorer to your downloaded CurseForge `.zip` profile.
-4. **Automatic Compilation:** CurseForge will read our project index tracker, automatically install the correct version of **Fabric**, pull all correct mod versions from their CDN, and construct your instance.
+3. Import the downloaded `.mrpack` file, or install the modpack directly from the Modrinth App.
+
+4. Wait for the installation to finish, then launch the game.
+
+The Modrinth App will automatically install the correct Minecraft, Fabric, and mod versions.
 
 ---
 
-## 🔵 Method 3: GitHub Manual Source Archive (`.zip`)
-*Exclusive to our GitHub releases page:* https://github.com/Adventurehkus/Toast-Revised/releases. *Recommended for vanilla launcher users or manual profile builders. This standalone archive includes our raw config directories, custom scripts, options, and server configurations.*
+## Method 2: CurseForge App (.zip)
 
-### 🛠️ Prerequisites
-Before extracting the files, ensure you have created a clean, standalone **Fabric** profile matching the Minecraft version of the release you downloaded.
+If you use CurseForge, installation is just as simple.
 
-### 📂 Archive Contents Overview
-Inside this GitHub-exclusive archive, you will find the following core directories and structures:
-* `mods/` — Core performance overhauls and utility tools.
-* `resourcepacks/` — Pre-mapped visual, immersive, and 3D geometry assets.
-* `shaderpacks/` — Cinematic performance light pipelines (`Complementary Reimagined`).
-* `config/` — Fine-tuned hardware scaling and mod setting profiles.
-* `options.txt` — Pre-loaded controls, interface scales, and rendering defaults.
-* `servers.dat` — Our community multiplayer configurations pre-mapped to your multiplayer list.
+1. Download the latest release from CurseForge:
+   https://curseforge.com/minecraft/modpacks/toast-revised/files
 
-### ⚙️ Manual Deployment Steps
-1. **Locate Your Directory:** Open your launcher's instance folder, or open your default system game path:
-   * **Windows:** Press `Win + R`, type `%appdata%\.minecraft`, and hit Enter.
-2. **Backup Existing Data:** If you are overwriting an existing active profile, make a backup copy of your personal `saves/` or `options.txt` files first.
-3. **Extract & Merge:** Extract the contents of the GitHub source `.zip` directly into your target game or instance folder. 
-   * Allow your operating system to safely merge directories and **overwrite** files if prompted (this ensures our custom configuration profiles, `servers.dat`, and optimized `options.txt` map correctly).
-4. **Boot Up:** Start your launcher, verify your profile is set to boot the correct version of **Fabric**, and hit Play!
+2. Open the **CurseForge App**.
+
+3. Select **Create Custom Profile** or **Import**, then choose the downloaded file.
+
+4. Allow the launcher to install the required files before launching the game.
+
+The CurseForge App will automatically configure the correct Minecraft and Fabric versions.
 
 ---
 
-### 💡 Peak Performance Checklist
-To get the absolute smoothest frame pacing out of your fresh installation, verify these parameters on first boot:
-* **RAM Allocation:** Allocate between **4 GB and 8 GB** in your launcher settings.
-* **GPU Detection:** Hit `F3` in-game to verify Minecraft is utilizing your dedicated performance GPU rather than integrated system graphics.
+## Method 3: Manual Installation (GitHub)
+
+Manual installation is recommended for advanced users or anyone who prefers installing the modpack without a launcher.
+
+Download the latest release from GitHub:
+
+https://github.com/Adventurehkus/Toast-Revised/releases
+
+### Before You Begin
+
+Before installing, make sure you have:
+
+- A clean Fabric installation that matches the Minecraft version of the release.
+- Fabric Loader installed.
+- A backup of any existing Minecraft profile you plan to modify.
+
+---
+
+## Archive Contents
+
+The release archive includes everything needed to run Toast Revised, including:
+
+- `mods/` — All required mods.
+- `config/` — Configuration files.
+- `resourcepacks/` — Included resource packs.
+- `shaderpacks/` — Optional shader packs.
+- `options.txt` — Recommended game settings.
+- `servers.dat` — Default multiplayer server list.
+
+---
+
+## Manual Installation Steps
+
+1. Open your Minecraft directory.
+
+   On Windows, press **Win + R**, then enter:
+
+   ```
+   %appdata%\.minecraft
+   ```
+
+2. Back up any existing saves, configuration files, or settings.
+
+3. Extract the contents of the Toast Revised archive into the Minecraft directory.
+
+4. Allow Windows to merge folders and replace files when prompted.
+
+5. Launch Minecraft using the matching **Fabric** profile.
+
+---
+
+## Recommended Settings
+
+For the best experience:
+
+- Allocate **4–8 GB** of RAM to Minecraft.
+- Update graphics drivers to the latest available version.
+- Verify that Minecraft is using the dedicated GPU (if applicable) by pressing **F3** in-game.
+- Keep shaders and high-resolution resource packs disabled if maximum performance is the priority.
