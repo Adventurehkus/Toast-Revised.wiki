@@ -9,15 +9,7 @@ Toast Revised is designed to perform well using Minecraft's default Java setting
 Allocate **8 GB** of RAM and use the following JVM arguments:
 
 ```text
--Xms8G
--Xmx8G
--XX:+UnlockExperimentalVMOptions
--XX:+UseG1GC
--XX:G1NewSizePercent=20
--XX:G1ReservePercent=20
--XX:MaxGCPauseMillis=50
--XX:G1HeapRegionSize=32M
--Xss4M
+-Xms8G -Xmx8G -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -Xss4M
 ```
 
 > **Note:** Only allocate 8 GB of RAM if your system has enough available memory. For most players, allocating **4–8 GB** is recommended.
