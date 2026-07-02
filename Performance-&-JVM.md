@@ -1,27 +1,64 @@
-# ⚡ Performance Calibration & JVM Engine
+# ⚡ Performance Calibration & JVM Settings
 
-To unlock the maximum framerate potential of Toast Revised, the runtime environment requires precise garbage collection handling and optimized memory allocation. Below is the official runtime engine profile recommended for launching this pack.
+Toast Revised is designed to perform well using Minecraft's default Java settings. However, for systems with enough available memory, adjusting the JVM arguments can help improve frame consistency and reduce garbage collection pauses.
 
-## ⚙️ Recommended JVM Arguments
+---
 
-For optimal garbage collection behavior, reduced micro-stutters, and sustained frame pacing, copy and paste the following arguments into your launcher profile (Prism, Modrinth, or CurseForge):
+## Recommended JVM Arguments
+
+Allocate **8 GB** of RAM and use the following JVM arguments:
 
 ```text
--Xms8G -Xmx8G -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -Xss4M
-
+-Xms8G
+-Xmx8G
+-XX:+UnlockExperimentalVMOptions
+-XX:+UseG1GC
+-XX:G1NewSizePercent=20
+-XX:G1ReservePercent=20
+-XX:MaxGCPauseMillis=50
+-XX:G1HeapRegionSize=32M
+-Xss4M
 ```
 
-### 🔬 Technical Breakdown of the Arguments
+> **Note:** Only allocate 8 GB of RAM if your system has enough available memory. For most players, allocating **4–8 GB** is recommended.
 
-* **`-Xms8G -Xmx8G`**
-Locks the initial and maximum memory allocation tightly at 8 GB. This prevents the Java Virtual Machine from constantly resizing its memory footprint mid-game, eliminating a major source of aggressive frame drops.
-* **`-XX:+UseG1GC`**
-Activates the Garbage-First (G1) Garbage Collector. G1 is superior for high-memory gaming configurations because it splits the heap into smaller regions and prioritizes cleaning up the ones filled with the most "garbage" first.
-* **`-XX:G1NewSizePercent=20` & `-XX:G1ReservePercent=20**`
-Sets explicit boundaries for memory allocation spaces. Reserving 20% ensures that there is always a safe buffer zone for temporary objects created by heavy chunk rendering and entity updates, preventing sudden memory exhaustion.
-* **`-XX:MaxGCPauseMillis=50`**
-Instructs the collector to strictly target a maximum pause time of 50 milliseconds per cycle. This shifts garbage collection into fast, unnoticeable micro-bursts instead of long, distracting freezes.
-* **`-XX:G1HeapRegionSize=32M`**
-Increases the region block sizing to 32MB. This is ideal for managing large quantities of asset data (like 3D block models and animation maps) without overwhelming the GC tracking tables.
-* **`-Xss4M`**
-Expands the thread stack size to 4MB, allowing heavy background math routines (such as sound physics calculations and pathfinding) ample space to compute safely.
+---
+
+## What These Arguments Do
+
+### `-Xms8G -Xmx8G`
+
+Sets both the minimum and maximum heap size to **8 GB**, preventing Java from constantly resizing memory during gameplay. This can help reduce stuttering caused by memory allocation.
+
+### `-XX:+UseG1GC`
+
+Enables the **Garbage-First (G1) Garbage Collector**, which is optimized for applications like Minecraft that benefit from shorter garbage collection pauses.
+
+### `-XX:G1NewSizePercent=20`
+
+Allocates approximately **20%** of the heap to the young generation, helping improve the handling of newly created objects.
+
+### `-XX:G1ReservePercent=20`
+
+Reserves **20%** of the heap as free space, reducing the chance of memory pressure during gameplay.
+
+### `-XX:MaxGCPauseMillis=50`
+
+Sets a target maximum garbage collection pause time of **50 milliseconds**, helping maintain smoother frame pacing.
+
+### `-XX:G1HeapRegionSize=32M`
+
+Uses **32 MB** heap regions, which can improve memory management on systems with larger heap sizes.
+
+### `-Xss4M`
+
+Sets the thread stack size to **4 MB**, providing additional space for threads that require deeper stack usage.
+
+---
+
+## Recommendations
+
+- Allocate **4–8 GB** of RAM depending on the amount of memory installed in your system.
+- Avoid allocating all available system memory to Minecraft, as the operating system and background applications also require RAM.
+- These JVM arguments are intended for **Java 21**, which is used by modern Minecraft versions.
+- If Minecraft already runs smoothly on your system, changing JVM arguments may provide little or no noticeable improvement.
