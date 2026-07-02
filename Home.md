@@ -2,59 +2,52 @@
 
 ### *Freshly Baked. Smoothly Optimized. Perfectly Balanced.*
 
-Welcome to the official development repository for **Toast Revised**, a premium, client-side Vanilla+ initiative designed to elevate the Minecraft experience into something incredibly smooth, crisp, and responsive.
+Welcome to the development repository for **Toast Revised**.
 
-Instead of overloading the game with heavy content, Toast Revised completely overhauls performance, refines animations, and upgrades user interfaces. We establish a rock-solid, high-FPS foundation that honors classic Minecraft while delivering the modern utility, social features, and visual polish that players deserve.
+Toast Revised is a Vanilla+ optimization modpack focused on improving Minecraft's performance, visuals, and overall experience without changing what makes the game enjoyable. Rather than adding large amounts of new content, the project focuses on making Minecraft smoother, more responsive, and easier to use through carefully selected performance and quality-of-life improvements.
 
----
-
-## 🌟 Our Core Philosophy
-
-The Toast Revised Standard is built on three core pillars:
-
-> **Let it Flow: Buttery Smooth Performance**
-> Powered by a modern optimization engine featuring Sodium, Lithium, and ImmediatelyFast, this configuration maximizes frame rates and minimizes memory usage so your hardware runs flawlessly.
-> 
-> 
-
-> **Bring it to Life: Living, Breathing World**
-> By combining Fresh Animations and immersive sound physics configurations, the world feels incredibly dynamic, bringing entities and environments to life without sacrificing the vanilla aesthetic.
-> 
-> 
-
-> **Keep it Simple: Frictionless Utility & Socials**
-> With advanced tools like Xaero's Maps, Roughly Enough Items, and seamless built-in multiplayer connection features powered by Essential, managing your world and playing with friends is entirely effortless.
-> 
-> 
+The goal is simple: create a polished Vanilla+ experience that feels familiar while taking advantage of modern optimization tools.
 
 ---
 
-## 💻 Hardware-Targeted Optimization
+## Core Philosophy
 
-Toast Revised is meticulously tuned and engineered to deliver top-tier performance on modern mid-range gaming laptops and desktops. The performance baseline for this configuration targets systems running hardware environments equivalent to:
+Toast Revised is built around three core principles.
 
-* **Processor (CPU):** Intel Core i5 (13th Gen H-Series / 8 Cores / 12 Threads architecture) or equivalent.
+> **Buttery Smooth Performance**
+>
+> Performance comes first. Optimization mods such as Sodium, Lithium, FerriteCore, and ImmediatelyFast help improve frame rates, reduce memory usage, and provide a more stable experience across a wide range of hardware.
 
+> **Modern Visual Experience**
+>
+> Visual enhancements should complement Minecraft, not replace it. Shader support, connected textures, and carefully selected resource packs help create a cleaner and more immersive experience while maintaining excellent performance.
 
-* **Graphics (GPU):** NVIDIA GeForce RTX 4050 (6 GB VRAM) dedicated setups.
-
-
-* **System Memory:** 16 GB RAM baseline configurations.
-
-
-
-By utilizing aggressive client-side optimization mods alongside curated internal rendering thresholds, Toast Revised guarantees a stutter-free experience with maximum frame delivery, even when running heavy 3D resource packs and shaders simultaneously.
+> **Quality of Life**
+>
+> Every included feature is chosen to make Minecraft easier and more enjoyable to play. From better menus to multiplayer improvements and utility mods, the focus is on convenience without unnecessary complexity.
 
 ---
 
-## ⚖️ Legal & Permissions
+## Performance Targets
 
-Toast Revised is built with absolute respect for the incredible creators in the Minecraft modding ecosystem.
+Toast Revised is designed to perform well on a wide variety of systems, from entry-level computers to modern gaming hardware.
 
-* **Credits:** All mod, resource pack, shader, and asset authors are fully credited within our related project documentation and specialized override assets credit in our official changelogs.
+Recommended specifications include:
 
+- **Processor (CPU):** Modern quad-core processor or better.
+- **Graphics (GPU):** Any graphics card with current OpenGL support.
+- **Memory:** 4 GB of allocated RAM (8 GB or more recommended for larger resource packs and shaders).
 
-* **Creator Support:** We highly encourage our players and community members to visit the original project pages of the individual mod and texture creators to support their brilliant work.
+Performance will vary depending on the selected resource packs, shaders, and system hardware, but the default configuration is designed to provide a smooth experience without additional setup.
 
+---
 
-* **License:** This modpack configuration project is licensed under the **GNU GPLv3 License**, promoting an open, transparent, and collaborative community modding experience.
+## Legal & Licensing
+
+Toast Revised is built with respect for the Minecraft modding community and the creators who make the project possible.
+
+- **Credits:** All mods, resource packs, shaders, and other included assets are credited in the project documentation where applicable.
+
+- **Creator Support:** Players are encouraged to visit the original project pages and support the creators behind the mods and resources included in Toast Revised.
+
+- **License:** Toast Revised is released under the **GNU General Public License v3.0 (GPL-3.0)**, promoting transparency, collaboration, and open-source development.
