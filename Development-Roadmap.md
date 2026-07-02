@@ -1,27 +1,51 @@
-# 🗺️ Development Strategy & Architecture Roadmap
+# 🚧 Development Strategy & Roadmap
 
-Toast Revised follows a strict, highly organized release pipeline designed to provide absolute parity across the most popular modern modding toolchains.
+Toast Revised follows a structured development process to ensure every release is stable, consistent, and ready for everyday use. New features, optimizations, and fixes are thoroughly tested before becoming part of a public release.
 
-## 🔄 The Parity Pipeline Pattern
+---
 
-To keep project tracking organized and eliminate bugs, development follows a strict cyclical migration strategy:
+## Development Workflow
+
+Every release follows the same general process:
 
 ```mermaid
 graph LR
-    A[Build & Test on Fabric] --> B[Verify Configuration Stability]
-    B --> C[Port Direct Parity to Quilt]
-    C --> D[Release Production Dual-Builds]
+    A[Develop & Test on Fabric] --> B[Verify Stability & Performance]
+    B --> C[Port Changes to Quilt]
+    C --> D[Release Stable Builds]
     D --> A
-
 ```
 
-1. **Fabric Staging:** A version profile is fully built, tested, and fine-tuned on the Fabric loader first.
-2. **Quilt Translation:** Once the Fabric configuration achieves a perfectly stable, high-FPS baseline, the entire mod assembly and customized configuration structure are systematically transferred over to Quilt.
-3. **Repeat & Tag:** This pattern ensures that no matter which of the two loaders a community member prefers, they receive an identical feature set, identical configuration values, and uncompromised performance metrics.
+### 1. Fabric Development
 
-## 🎯 Game Version Trajectory
+New features, optimizations, and bug fixes are developed and tested on **Fabric** first. This serves as the primary development platform.
 
-The overarching mission for the Toast Revised environment is long-term version coverage:
+### 2. Stability Verification
 
-* **Full Release Parity:** The goal is to aggressively port and support Toast Revised across *every major release version of Minecraft* where the underlying core optimization mod chain is supported.
-* **No Snapshot Builds:** To maintain a polished, premium experience free of corrupting save bugs, development explicitly skips experimental snapshot versions. We focus 100% of our engineering efforts onto stable, finalized Mojang releases.
+Before a release is published, changes are tested to ensure they provide the expected performance improvements and do not introduce regressions or compatibility issues.
+
+### 3. Quilt Support
+
+Once the Fabric version is considered stable, the same changes are ported to **Quilt**, keeping both loaders as consistent as possible.
+
+### 4. Stable Release
+
+After testing is complete, new releases are published for both supported platforms.
+
+---
+
+## Project Goals
+
+Toast Revised is developed with a few long-term goals in mind.
+
+### Version Support
+
+Support is focused on stable Minecraft releases. New Minecraft versions will be supported as they become practical for long-term use.
+
+### Feature Parity
+
+Fabric and Quilt releases aim to provide the same features, performance improvements, and overall experience whenever possible.
+
+### Stability First
+
+Experimental snapshots are not supported. Development focuses on stable Minecraft releases to provide a reliable experience for players.
